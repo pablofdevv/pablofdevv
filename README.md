@@ -31,14 +31,20 @@ I build web applications, APIs and secure systems, with a background in systems,
 
 ## Featured projects
 
-| Project | Description |
-|:---|:---|
-| [digital-supply-template](https://github.com/pablofdevv/digital-supply-template) | E-commerce template for digital supply stores: Astro, Firebase Auth, PWA, EN/ES i18n and a demo mode that needs no backend. |
-| [rastro-web](https://github.com/pablofdevv/rastro-web) | Frontend for a second-hand marketplace built with React, Vite, TypeScript and RTK Query, with CI on GitHub Actions. |
-| [auth-login-template](https://github.com/pablofdevv/auth-login-template) | Social login (Google, Apple, GitHub) with Next.js and Auth.js. All copy is editable from a single file. |
-| [portfolio-template](https://github.com/pablofdevv/portfolio-template) | Multi-page portfolio template in HTML/CSS/JS, plus a React and Vite version. MIT licensed. |
-| [zyra-loading-screens](https://github.com/pablofdevv/zyra-loading-screens) | Nine FiveM loading screens (NUI) in HTML, CSS and JavaScript. |
-| [ZyraStoreVercel](https://github.com/pablofdevv/ZyraStoreVercel) | Landing page for a FiveM scripts marketplace, deployed on Vercel. |
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/pablofdevv/digital-supply-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/digital-supply-template-dark.svg"><img src="assets/cards/digital-supply-template-light.svg" alt="digital-supply-template" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://github.com/pablofdevv/rastro-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rastro-web-dark.svg"><img src="assets/cards/rastro-web-light.svg" alt="rastro-web" width="100%"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/pablofdevv/auth-login-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/auth-login-template-dark.svg"><img src="assets/cards/auth-login-template-light.svg" alt="auth-login-template" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://github.com/pablofdevv/portfolio-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/portfolio-template-dark.svg"><img src="assets/cards/portfolio-template-light.svg" alt="portfolio-template" width="100%"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/pablofdevv/zyra-loading-screens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zyra-loading-screens-dark.svg"><img src="assets/cards/zyra-loading-screens-light.svg" alt="zyra-loading-screens" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://github.com/pablofdevv/ZyraStoreVercel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ZyraStoreVercel-dark.svg"><img src="assets/cards/ZyraStoreVercel-light.svg" alt="ZyraStoreVercel" width="100%"></picture></a></td>
+  </tr>
+</table>
 
 ## Certifications
 

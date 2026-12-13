@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="244" viewBox="0 0 480 244" role="img" aria-label="digital-supply-template">
+<polygon points="22,1 479,1 479,221 457,243 1,243 1,22" fill="#0d1117" stroke="#30363d" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="28" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#f0f6fc">digital-supply-template</text>
+<text x="28" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9da7b3">E-commerce template for digital supply stores with</text>
+<text x="28" y="134" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9da7b3">Firebase Auth, PWA, EN/ES i18n and a demo mode that</text>
+<text x="28" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9da7b3">needs no backend.</text>
+<rect x="28" y="186" width="59" height="30" rx="7" fill="#0d1117" stroke="#3d444d" stroke-width="1"/>
+<text x="57.5" y="205.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#9da7b3">ASTRO</text>
+<rect x="95" y="186" width="84" height="30" rx="7" fill="#0d1117" stroke="#3d444d" stroke-width="1"/>
+<text x="137.0" y="205.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#9da7b3">FIREBASE</text>
+<rect x="187" y="186" width="41" height="30" rx="7" fill="#0d1117" stroke="#3d444d" stroke-width="1"/>
+<text x="207.5" y="205.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#9da7b3">PWA</text>
+<rect x="236" y="186" width="50" height="30" rx="7" fill="#0d1117" stroke="#3d444d" stroke-width="1"/>
+<text x="261.0" y="205.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#9da7b3">I18N</text>
+</svg>
