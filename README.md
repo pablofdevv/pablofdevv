@@ -1,98 +1,49 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Pablo+%F0%9F%91%8B;Full-Stack+Developer;Web+%C2%B7+APIs+%C2%B7+Cybersecurity;Building+in+public+%E2%9C%A8" alt="Typing SVG" />
-  <p><strong>Full-Stack Developer building modern web applications, scalable APIs, and secure systems.</strong></p>
+# Pablo Flores
 
-  <p>
-    <a href="https://myportfollio.bid" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-myportfollio.bid-0071e3?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/pablo-flores-carsi/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Pablo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:pablo.florescarsi@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
-</div>
+**Desarrollador full-stack** en Valencia. Construyo aplicaciones web, APIs y sistemas seguros, con base en sistemas, redes y ciberseguridad defensiva.
+
+[Portfolio](https://myportfollio.bid) · [LinkedIn](https://www.linkedin.com/in/pablo-flores-carsi/) · [Certificados](https://myportfollio.bid/#certificates)
 
 ---
 
-### 🚀 About Me
+## En qué trabajo
 
-Full-Stack Developer with a solid foundation in systems, networking, and cybersecurity. I focus on building high-performance web applications, clean Apple-inspired UI, and agentic architectures powered by AI.
+- **Frontend:** React y TypeScript, con interfaces cuidadas y responsive.
+- **Backend:** Node.js y APIs REST, con validación y persistencia.
+- **IA agéntica:** uso de herramientas con la API de Claude y Model Context Protocol (MCP).
 
-- 📍 Location: **Valencia, Spain 🇪🇸**
-- 🌐 Portfolio: **[myportfollio.bid](https://myportfollio.bid)**
-- ⚡ Focus: **React & TypeScript Frontend · Node.js & REST APIs · Agentic AI (MCP)**
+## Stack
 
----
+| Área | Tecnologías |
+|:---|:---|
+| Frontend | React, TypeScript, JavaScript, Vite, Tailwind CSS, HTML, CSS |
+| Backend y datos | Node.js, Express, MySQL, MongoDB |
+| Herramientas y despliegue | Git, GitHub Actions, Docker, Vercel, Cloudflare, Linux |
 
-### 🛠️ Tech Stack
+## Proyectos destacados
 
-#### 💻 Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,html,css" alt="Frontend Stack" />
-</p>
+| Proyecto | Qué es |
+|:---|:---|
+| [digital-supply-template](https://github.com/pablofdevv/digital-supply-template) | Plantilla de tienda de suministros digitales con Astro, Firebase Auth, PWA, EN/ES y modo demo sin backend. |
+| [rastro-web](https://github.com/pablofdevv/rastro-web) | Frontend de una plataforma de compraventa de segunda mano con React, Vite, TypeScript y RTK Query. CI con GitHub Actions. |
+| [auth-login-template](https://github.com/pablofdevv/auth-login-template) | Login social (Google, Apple, GitHub) con Next.js y Auth.js. Textos editables desde un único archivo. |
+| [portfolio-template](https://github.com/pablofdevv/portfolio-template) | Plantilla de portfolio con HTML, CSS y JS, y versión en React y Vite. Licencia MIT. |
+| [zyra-loading-screens](https://github.com/pablofdevv/zyra-loading-screens) | 9 pantallas de carga para FiveM (NUI) en HTML, CSS y JS. |
+| [ZyraStoreVercel](https://github.com/pablofdevv/ZyraStoreVercel) | Landing de una tienda de scripts para FiveM, desplegada en Vercel. |
 
-- **Core:** React, TypeScript, JavaScript (ES6+), HTML5, CSS3
-- **Styling & UI:** Tailwind CSS, PostCSS, Responsive Design, Design Systems
+## Certificaciones
 
-#### ⚙️ Backend & Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb" alt="Backend Stack" />
-</p>
+11 acreditaciones oficiales de Anthropic Claude Academy sobre agentes, uso de herramientas y MCP. Algunas, con verificación pública:
 
-- **Server & Logic:** Node.js, Express, RESTful APIs
-- **Persistence:** MySQL (Relational modeling), MongoDB (NoSQL)
+- [Claude: Tool Use with the Messages API](https://academy.claude.com/verify/5999a03ae8b41d65d13df3be9325ee8f)
+- [Introduction to Model Context Protocol (MCP)](https://academy.claude.com/verify/05c17f373105e73be51cd65fd295712c)
+- [Claude Cowork: Multi-Agent Workflows](https://academy.claude.com/verify/4c0cd3cd44a1613463c8be375ece9f26)
+- [Claude Platform 101](https://academy.claude.com/verify/06e0d45020571e6a4984e0803b955024)
+- [Claude 101 & Prompt Engineering](https://academy.claude.com/verify/8f4fad8015a44714d02a0d4c4071b37c)
+- [Claude in Action](https://academy.claude.com/verify/f04f348d0ced0afcc76b43bb72b749cc)
 
-#### 🛡️ Tools, Infrastructure & Security
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,docker,cloudflare,vercel,vscode" alt="Tools & Infra" />
-</p>
+Las 11, en el [portfolio](https://myportfollio.bid/#certificates).
 
-- **DevOps & Deployment:** Git, GitHub Actions, Vercel, Cloudflare (DNS, WAF, SSL), Docker
-- **Systems & Security:** Linux / Bash, Networking, Defensive Cybersecurity (OT/IT)
+## Contacto
 
----
-
-### 🏅 Official Certifications — Anthropic Claude Academy (11)
-
-Official accreditation in agentic systems, tool use, and Model Context Protocol:
-
-| Credential | Category | Issuer | Verify |
-|:---|:---:|:---:|:---:|
-| **Claude: Tool Use with the Messages API** | Core API & Tools | Anthropic | [Verify](https://academy.claude.com/verify/5999a03ae8b41d65d13df3be9325ee8f) |
-| **Introduction to Model Context Protocol (MCP)** | Protocols | Anthropic | [Verify](https://academy.claude.com/verify/05c17f373105e73be51cd65fd295712c) |
-| **Claude Cowork: Multi-Agent Workflows** | Agents | Anthropic | [Verify](https://academy.claude.com/verify/4c0cd3cd44a1613463c8be375ece9f26) |
-| **Claude Platform 101** | Platform | Anthropic | [Verify](https://academy.claude.com/verify/06e0d45020571e6a4984e0803b955024) |
-| **Claude 101 & Prompt Engineering** | Fundamentals | Anthropic | [Verify](https://academy.claude.com/verify/8f4fad8015a44714d02a0d4c4071b37c) |
-| **Claude in Action** | Applied | Anthropic | [Verify](https://academy.claude.com/verify/f04f348d0ced0afcc76b43bb72b749cc) |
-| *View all 11 official credentials on the portfolio* | — | — | [myportfollio.bid](https://myportfollio.bid/#certificates) |
-
----
-
-### 📌 Featured Projects
-
-- 🌐 **[Professional Portfolio](https://myportfollio.bid)** — Hybrid web app built with Vite 8, React 19, Tailwind CSS, and Apple-inspired UI.
-- 🔗 **[api-fitval](https://github.com/PablooFf-tech/api-fitval)** — Structured REST API with data validation and persistence.
-- 🔍 **[api-rastro](https://github.com/PablooFf-tech/api-rastro)** — Backend service for data tracking and processing.
-- 🗄️ **[sql-gimnasio](https://github.com/PablooFf-tech/sql-gimnasio)** — Relational database design, complex SQL queries, and referential integrity.
-- 🔐 **[auth-login-template](https://github.com/PablooFf-tech/auth-login-template)** — Secure authentication flow with a clean, responsive UI.
-- 🚀 **[ZyraStoreVercel](https://github.com/PablooFf-tech/ZyraStoreVercel)** — Production web platform focused on performance.
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PablooFf-tech&theme=github_dark" alt="GitHub Stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PablooFf-tech&theme=github_dark" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=PablooFf-tech&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <sub>Developed and maintained by <strong>Pablo</strong> · Valencia, Spain</sub>
-</div>
+[LinkedIn](https://www.linkedin.com/in/pablo-flores-carsi/) · [Portfolio](https://myportfollio.bid)
