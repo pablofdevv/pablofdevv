@@ -1,39 +1,48 @@
-# Pablo Flores
+<div align="center">
 
-**Desarrollador full-stack** en Valencia. Construyo aplicaciones web, APIs y sistemas seguros, con base en sistemas, redes y ciberseguridad defensiva.
+<img src="https://readme-typing-svg.demolab.com?font=Hanken+Grotesk&weight=600&size=30&duration=3200&pause=1100&color=0A84FF&center=true&vCenter=true&width=640&height=56&lines=Pablo+Flores;Full-Stack+Developer;React+%C2%B7+TypeScript+%C2%B7+Node.js;Secure%2C+scalable+web+applications" alt="Pablo Flores — Full-Stack Developer" />
 
-[Portfolio](https://myportfollio.bid) · [LinkedIn](https://www.linkedin.com/in/pablo-flores-carsi/) · [Certificados](https://myportfollio.bid/#certificates)
+<p><strong>Full-Stack Developer based in Valencia, Spain.</strong><br/>
+I build web applications, APIs and secure systems, with a background in systems, networking and defensive cybersecurity.</p>
+
+<p>
+  <a href="https://myportfollio.bid">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pablo-flores-carsi/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://myportfollio.bid/#certificates">Certifications</a>
+</p>
+
+</div>
 
 ---
 
-## En qué trabajo
+## Focus
 
-- **Frontend:** React y TypeScript, con interfaces cuidadas y responsive.
-- **Backend:** Node.js y APIs REST, con validación y persistencia.
-- **IA agéntica:** uso de herramientas con la API de Claude y Model Context Protocol (MCP).
+- **Frontend:** React and TypeScript, with carefully designed, responsive interfaces.
+- **Backend:** Node.js and REST APIs with validation and persistence.
+- **Agentic AI:** tool use with the Claude API and the Model Context Protocol (MCP).
 
 ## Stack
 
-| Área | Tecnologías |
+| Area | Technologies |
 |:---|:---|
 | Frontend | React, TypeScript, JavaScript, Vite, Tailwind CSS, HTML, CSS |
-| Backend y datos | Node.js, Express, MySQL, MongoDB |
-| Herramientas y despliegue | Git, GitHub Actions, Docker, Vercel, Cloudflare, Linux |
+| Backend & data | Node.js, Express, MySQL, MongoDB |
+| Tooling & delivery | Git, GitHub Actions, Docker, Vercel, Cloudflare, Linux |
 
-## Proyectos destacados
+## Featured projects
 
-| Proyecto | Qué es |
+| Project | Description |
 |:---|:---|
-| [digital-supply-template](https://github.com/pablofdevv/digital-supply-template) | Plantilla de tienda de suministros digitales con Astro, Firebase Auth, PWA, EN/ES y modo demo sin backend. |
-| [rastro-web](https://github.com/pablofdevv/rastro-web) | Frontend de una plataforma de compraventa de segunda mano con React, Vite, TypeScript y RTK Query. CI con GitHub Actions. |
-| [auth-login-template](https://github.com/pablofdevv/auth-login-template) | Login social (Google, Apple, GitHub) con Next.js y Auth.js. Textos editables desde un único archivo. |
-| [portfolio-template](https://github.com/pablofdevv/portfolio-template) | Plantilla de portfolio con HTML, CSS y JS, y versión en React y Vite. Licencia MIT. |
-| [zyra-loading-screens](https://github.com/pablofdevv/zyra-loading-screens) | 9 pantallas de carga para FiveM (NUI) en HTML, CSS y JS. |
-| [ZyraStoreVercel](https://github.com/pablofdevv/ZyraStoreVercel) | Landing de una tienda de scripts para FiveM, desplegada en Vercel. |
+| [digital-supply-template](https://github.com/pablofdevv/digital-supply-template) | E-commerce template for digital supply stores: Astro, Firebase Auth, PWA, EN/ES i18n and a demo mode that needs no backend. |
+| [rastro-web](https://github.com/pablofdevv/rastro-web) | Frontend for a second-hand marketplace built with React, Vite, TypeScript and RTK Query, with CI on GitHub Actions. |
+| [auth-login-template](https://github.com/pablofdevv/auth-login-template) | Social login (Google, Apple, GitHub) with Next.js and Auth.js. All copy is editable from a single file. |
+| [portfolio-template](https://github.com/pablofdevv/portfolio-template) | Multi-page portfolio template in HTML/CSS/JS, plus a React and Vite version. MIT licensed. |
+| [zyra-loading-screens](https://github.com/pablofdevv/zyra-loading-screens) | Nine FiveM loading screens (NUI) in HTML, CSS and JavaScript. |
+| [ZyraStoreVercel](https://github.com/pablofdevv/ZyraStoreVercel) | Landing page for a FiveM scripts marketplace, deployed on Vercel. |
 
-## Certificaciones
+## Certifications
 
-11 acreditaciones oficiales de Anthropic Claude Academy sobre agentes, uso de herramientas y MCP. Algunas, con verificación pública:
+Eleven official Anthropic Claude Academy credentials covering agents, tool use and MCP. Selected, with public verification:
 
 - [Claude: Tool Use with the Messages API](https://academy.claude.com/verify/5999a03ae8b41d65d13df3be9325ee8f)
 - [Introduction to Model Context Protocol (MCP)](https://academy.claude.com/verify/05c17f373105e73be51cd65fd295712c)
@@ -42,8 +51,10 @@
 - [Claude 101 & Prompt Engineering](https://academy.claude.com/verify/8f4fad8015a44714d02a0d4c4071b37c)
 - [Claude in Action](https://academy.claude.com/verify/f04f348d0ced0afcc76b43bb72b749cc)
 
-Las 11, en el [portfolio](https://myportfollio.bid/#certificates).
+All eleven are listed on the [portfolio](https://myportfollio.bid/#certificates).
 
-## Contacto
+---
 
-[LinkedIn](https://www.linkedin.com/in/pablo-flores-carsi/) · [Portfolio](https://myportfollio.bid)
+<div align="center">
+  <sub>Valencia, Spain · <a href="https://myportfollio.bid">myportfollio.bid</a></sub>
+</div>
