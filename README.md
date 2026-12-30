@@ -32,18 +32,18 @@ I build web applications, APIs and secure systems, with a background in systems,
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/pablofdevv/digital-supply-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/digital-supply-template-dark.svg"><img src="assets/cards/digital-supply-template-light.svg" alt="digital-supply-template" width="48.5%"></picture></a>
+  <a href="https://github.com/pablofdevv/fitval-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fitval-web-dark.svg"><img src="assets/cards/fitval-web-light.svg" alt="fitval-web" width="48.5%"></picture></a>
+  <a href="https://github.com/pablofdevv/api-fitval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/api-fitval-dark.svg"><img src="assets/cards/api-fitval-light.svg" alt="api-fitval" width="48.5%"></picture></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/pablofdevv/rastro-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rastro-web-dark.svg"><img src="assets/cards/rastro-web-light.svg" alt="rastro-web" width="48.5%"></picture></a>
+  <a href="https://github.com/pablofdevv/ecommerce-shop-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ecommerce-shop-template-dark.svg"><img src="assets/cards/ecommerce-shop-template-light.svg" alt="ecommerce-shop-template" width="48.5%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/pablofdevv/auth-login-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/auth-login-template-dark.svg"><img src="assets/cards/auth-login-template-light.svg" alt="auth-login-template" width="48.5%"></picture></a>
-  <a href="https://github.com/pablofdevv/portfolio-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/portfolio-template-dark.svg"><img src="assets/cards/portfolio-template-light.svg" alt="portfolio-template" width="48.5%"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/pablofdevv/zyra-loading-screens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zyra-loading-screens-dark.svg"><img src="assets/cards/zyra-loading-screens-light.svg" alt="zyra-loading-screens" width="48.5%"></picture></a>
-  <a href="https://github.com/pablofdevv/ZyraStoreVercel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ZyraStoreVercel-dark.svg"><img src="assets/cards/ZyraStoreVercel-light.svg" alt="ZyraStoreVercel" width="48.5%"></picture></a>
+  <a href="https://github.com/pablofdevv/digital-supply-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/digital-supply-template-dark.svg"><img src="assets/cards/digital-supply-template-light.svg" alt="digital-supply-template" width="48.5%"></picture></a>
+  <a href="https://github.com/pablofdevv/zyra-fivem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zyra-fivem-dark.svg"><img src="assets/cards/zyra-fivem-light.svg" alt="zyra-fivem" width="48.5%"></picture></a>
 </p>
 
 ## Certifications
